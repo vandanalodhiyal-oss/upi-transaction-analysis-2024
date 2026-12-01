@@ -1,0 +1,70 @@
+{
+  "name": "UPI Official Fintech Theme",
+  "dataColors": [
+    "#093368",
+    "#F37021",
+    "#00A651",
+    "#D32F2F",
+    "#1E88E5",
+    "#FFB300",
+    "#546E7A",
+    "#26A69A"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#093368",
+  "tableAccent": "#093368",
+  "good": "#00A651",
+  "neutral": "#F37021",
+  "bad": "#D32F2F",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E0E6ED" } },
+            "radius": 15
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#D9E2EC" } },
+            "position": "Outer",
+            "preset": "BottomRight"
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#093368" } },
+            "fontSize": 15,
+            "bold": true,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F4F6F9" } },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": { "solid": { "color": "#E8EDF2" } }
+          }
+        ]
+      }
+    }
+  }
+}
