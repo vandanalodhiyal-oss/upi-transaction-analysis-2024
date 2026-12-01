@@ -10,6 +10,7 @@ An end-to-end data analytics project analyzing **2.50 Lakh UPI transactions (₹
 
 ## Key Metrics (Validated Across Python, SQL & Power BI)
 | Metric | Value |
+| :--- | :--- |
 | **Total Transactions** | 2,50,000 (2.50 L) |
 | **Total Transaction Value** | ₹32.79 Cr |
 | **Success Rate** | 95.05% |
@@ -22,16 +23,16 @@ An end-to-end data analytics project analyzing **2.50 Lakh UPI transactions (₹
 ## Dashboard Preview
 
 ### 1. Home Page
-![Home Page](images/home.png.jpeg)
+![Home Page](image/home.png.jpeg)
 
 ### 2. Executive Overview
-![Executive Overview](images/overview.png.jpeg)
+![Executive Overview](image/overview.png.jpeg)
 
 ### 3. Failure & Technical Analysis
-![Failure Analysis](images/failure.png.jpeg)
+![Failure Analysis](image/failure.png.jpeg)
 
 ### 4. Fraud & Risk Insights
-![Fraud Insights](images/fraud.pngj.jpeg)
+![Fraud Insights](image/fraud.pngj.jpeg)
 
 ## Key Business Insights & Recommendations
 1. **Network Bottleneck:** 3G networks show the highest failure rate. Encouraging users on low-bandwidth networks to use lightweight UPI Lite flows can reduce failed attempts.
