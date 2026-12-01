@@ -22,16 +22,16 @@ An end-to-end data analytics project analyzing **2.50 Lakh UPI transactions (₹
 ## Dashboard Preview
 
 ### 1. Home Page
-![Home Page](images/home.png)
+![Home Page](images/home.png.jpeg)
 
 ### 2. Executive Overview
-![Executive Overview](images/overview.png)
+![Executive Overview](images/overview.png.jpeg)
 
 ### 3. Failure & Technical Analysis
-![Failure Analysis](images/failure.png)
+![Failure Analysis](images/failure.png.jpeg)
 
 ### 4. Fraud & Risk Insights
-![Fraud Insights](images/fraud.png)
+![Fraud Insights](images/fraud.pngj.jpeg)
 
 ## Key Business Insights & Recommendations
 1. **Network Bottleneck:** 3G networks show the highest failure rate. Encouraging users on low-bandwidth networks to use lightweight UPI Lite flows can reduce failed attempts.
